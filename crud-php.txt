@@ -1,0 +1,8 @@
+/crud-php
+ ├── conexao.php
+ ├── index.php        (listar usuários)
+ ├── criar.php        (form cadastro)
+ ├── salvar.php       (salvar no banco)
+ ├── editar.php       (form edição)
+ ├── atualizar.php    (update)
+ └── deletar.php      (delete)
