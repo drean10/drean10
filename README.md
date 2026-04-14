@@ -27,7 +27,7 @@ Perfil versátil, unindo conhecimento técnico em tecnologia com visão estraté
 <h3 align="left">Linguagens e Ferramentas que domino:</h3>
 
 
-> _🚨☝️ Encontre uma lista completa de ícones e opções para adicionar suas habilidades [nesse link](https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list)._
+> _🚨☝️ Encontre uma lista completa de ícones e opções para adicionar suas habilidades [nesse link]([https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list](https://github.com/tandpfun/skill-icons/blob/main/icons/VSCode-Dark.svg))._
 
 
 <h3 align="left">Entre em contato comigo:</h3>
@@ -35,4 +35,3 @@ Perfil versátil, unindo conhecimento técnico em tecnologia com visão estraté
 [![Linkedin]([https://skillicons.dev/icons?i=linkedin](https://ssa-br.com/))]
 [![Gmail](drean.luiz2008@gmail.com)]
 
-> _🚨☝️ Encontre uma lista completa de ícones e opções para adicionar seus contatos [nesse link](https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list). **Lembre-se de atualizar os links para SUAS redes sociais!**_
